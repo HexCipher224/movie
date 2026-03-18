@@ -1,0 +1,16 @@
+h1{
+    font-family: 'Georgia', serif;/*use serif font for a classic look */
+    font-size: 3em;/* increase font size */
+    text-align: center;/* center allign the title */
+}
+p{
+    padding: 1em;/* add space arround the text */
+    color: #666;/* use light gray */
+    text-align: center;/* center allign the paragraph */
+}
+img{
+    border: 2px solid #ddd;/* add a solid gray border */
+    display: block;/* Removes bottom margin if the image is inline content. This is needed to center the image */
+    margin: 0 auto;/* This is to center the image horizontally */
+    width:33.33%;/* sets the img to one third of the screen */
+}
